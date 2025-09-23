@@ -1,4 +1,5 @@
 # UdemyLearn
+Built an angular v19 application to add and manage tasks for 6 users. Used browser local storage for data capturing. Able to add, complete tasks. Used core angular concepts to developp the application
 
 This project was generated using [Angular CLI](https://github.com/angular/angular-cli) version 19.2.15.
 
