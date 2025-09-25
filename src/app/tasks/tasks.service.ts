@@ -44,7 +44,7 @@ export class TaskService {
 
   addTasks(newTaskdata: AddTaskData, userId: string) {
     this.tasks.unshift({
-      id: new Date().getTime.toString(),
+      id: new Date().getTime().toString(),
       userId: userId,
       title: newTaskdata.title,
       summary: newTaskdata.summary,
